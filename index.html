@@ -1,85 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WhatsApp Form</title>
-
-  <style>
-    body{
-      margin:0;
-      height:100vh;
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      background:pink;
-      font-family:Arial, sans-serif;
-    }
-
-    .form-box{
-      width:320px;
-      background:#fff;
-      padding:25px;
-      border-radius:20px;
-      box-shadow:0 4px 10px rgba(0,0,0,0.2);
-    }
-
-    input, textarea{
-      width:100%;
-      padding:15px;
-      margin-bottom:20px;
-      border:3px dashed black;
-      border-radius:10px;
-      font-size:16px;
-      box-sizing:border-box;
-    }
-
-    textarea{
-      height:120px;
-      resize:none;
-    }
-
-    button{
-      width:100%;
-      padding:15px;
-      border:3px dashed red;
-      border-radius:10px;
-      background:yellow;
-      color:crimson;
-      
-      font-size:20px;
-      cursor:pointer;
-    }
-
-  </style>
-</head>
-
-<body>
-
-  <div class="form-box">
-
-    <!-- Number Box -->
-    <input type="text" id="number" placeholder="Enter WhatsApp Number">
-
-    <!-- Message Box -->
-    <textarea id="message" placeholder="Type Something...."></textarea>
-
-    <!-- Send Button -->
-    <button onclick="sendMessage()">Send Message</button>
-
-  </div>
-
-  <script>
-    function sendMessage(){
-
-      let number = document.getElementById("number").value;
-      let message = document.getElementById("message").value;
-
-      let url = "https://wa.me/" + number + "?text=" + encodeURIComponent(message);
-
-      window.open(url, "_blank");
-    }
-  </script>
-
-</body>
+<html>
+  <head>
+    <title> Color Changer</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="box">
+      <button id="btn" onclick="change()">Color changer </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
 </html>
